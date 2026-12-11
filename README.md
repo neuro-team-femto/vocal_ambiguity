@@ -22,3 +22,16 @@ In this repo you will find: *Pilot* containing the code for the initial pilot st
 * Stimulus generation - this contains *CLEESE* and a modified whisper *Whisper*
     * CLEESE makes random transformations on the audio filed to generate our stimuli. The full repo is [here](https://github.com/neuro-team-femto/cleese)
     * [Whisper](https://github.com/openai/whisper) was modified to provide log probabilities of specific words in order to generate mixed vowels for the stimuli
+
+
+## SSW
+
+* main folder is tts_validation
+* Experiment folders - code and data for TTS listening experiments
+* Whisper folder - data for whisper tests
+* Analysis and whisper test jupyter files contain the code for running the analyses 
+* csvs contain results from human experiments and whisper experiments
+
+## Preprint
+
+Preprint uses all previous code as well as code in the validation folder, this includes stimuli and experiment code as well as the analysis jupyter notebook
