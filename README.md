@@ -1,8 +1,15 @@
-[[Paper]](https://arxiv.org/pdf/2406.05515)
-[[Website]](https://rosielab.github.io/vocal_ambiguity/)
+[[Paper 2024]](https://arxiv.org/pdf/2406.05515)
+[[Website 2024]](https://rosielab.github.io/vocal_ambiguity/)
+[[Paper 2025]](https://www.isca-archive.org/ssw_2025/tuttosi25_ssw.html)
+[[Website 2025]](https://rosielab.github.io/clear_speech/)
+[[Preprint]](https://arxiv.org/pdf/2603.30032)
 
 Here lies the code for the Interpeech 2024 publication: **Mmm whatcha say? Uncovering distal and proximal context effects in first and
 second-language word perception using psychophysical reverse correlation**
+
+The 2025 Interspeech Speech Synthesis workshop paper: **You Sound a Little Tense: L2 Tailored Clear TTS Using Durational Vowel Properties**
+
+And the preprint: **Covertly improving intelligibility with data-driven adaptations to speech timing**
 
 Here we used psychophysical reverse correlation to determine what changes in duration and pitch control the perception of difficult vowels for English and French speakers in English and French. The work is currently being expanded to include Mandarin and Japanese first language speakers in English.
 
